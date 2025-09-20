@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Google Translate Shortcut",
+  "version": "1.0",
+  "description": "A simple Chrome extension adds shortcut to Google Translate website.",
+  "content_scripts": [
+    {
+      "matches": ["https://translate.google.com/*"],
+      "js": ["script.js"]
+    }
+  ]
+}
